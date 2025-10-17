@@ -1,0 +1,165 @@
+* { 
+  margin: 0;
+  padding: 0;
+  font-family: Bahnschrift;
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: #333;
+  overflow: hidden;
+  padding: 10px 30px;
+}
+
+.nav-list {
+  display: flex;              
+  justify-content:center;  
+  list-style: none;
+}
+
+.nav-item a {
+  display: block;
+  color: #F2F2F2;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-item a:hover {
+  background-color: #555; 
+}
+
+body{
+background-color: #F1E0C5;
+  }
+
+  img{
+    height:200px;
+    width:200px;
+    justify-content:center;
+    align-content:center;
+    display: flex;
+    margin:100px;
+  }
+
+  h1{
+    margin:0 auto;
+    color:#ff8c42;
+    font-weight: 700;
+
+  }
+
+  h4{
+    color:#ff8c42;
+  }
+
+.about-nav {
+  background-color: #333; 
+  justify-content: center; 
+  color: #ff8c42; 
+  font-size: 22px;
+  font-weight: bold;
+
+}
+
+h3{
+  text-align: center;
+
+}
+
+form {
+  background-color: ghostwhite;
+  margin: 40px auto;
+  padding: 20px;
+  width: 1000px;
+  height: 4000px;
+  border-radius: 10px;
+  border: 6px solid Crimson; /* 👈 this line adds a navy-blue border */
+  box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.center-img{
+  display:block;
+  margin-left:auto;
+  margin-right:auto;
+  border-radius: 30px;
+
+}
+
+dt{
+  text-align: center;
+  text-decoration: underline;
+  font-family: Bahnschrift;
+  font-weight:bold;
+
+}
+
+
+li{
+  list-style: none;
+}
+
+h6{
+  font-weight:bold;
+  text-align:center;
+  font-size:xx-large;
+
+}
+
+.Myworks-nav{
+background-color: #333; 
+  justify-content: center; 
+  color: #ff8c42; 
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.inner-border{
+  background-color: ghostwhite;
+  margin: 40px auto;
+  padding: 20px;
+  width: 600px;
+  height: 800px;
+  border-radius: 10px;
+  border: 2px solid Crimson; /* 👈 this line adds a navy-blue border */
+  box-shadow: inset 0px 0px 10px rgba(0, 0, 0, 0.5);
+}
+
+p{
+  font-weight:bold;
+  font-size:large;
+  text-align:Center;
+}
+
+label{
+  padding:6px;
+}
+
+.Options{
+  width: 500px; 
+  height:65px;
+    font-size: 20px; 
+
+  }
+
+  select{
+    border-radius:30px;
+  }
+
+.Big-text{
+  border-radius: 20px;
+}
+
+.Big-submit{
+  background-color: #74DCDC; 
+  color: white;
+  padding: 15px 32px; 
+  text-align: center;
+  font-size: 16px;
+  border-radius:30px;
+ 
+  display: inline-block; 
+}
